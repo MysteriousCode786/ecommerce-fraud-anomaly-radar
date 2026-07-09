@@ -126,7 +126,7 @@ st.markdown("Below is the filtered telemetry database. High-risk logs can be iso
 
 # Highlight anomalies rows with a subtle light-red color formatting for security teams
 def highlight_anomalies(row):
-    return['background-color: #FFD2D2' if row ['Is_Anomaly'] == 1 else '' for _ in row]
+    return['background-color: #FFD2D2; color: #000000;' if row ['Is_Anomaly'] == 1 else '' for _ in row]
 
 # Displaying interactive data frame with custom coloring rules
 st.dataframe(
